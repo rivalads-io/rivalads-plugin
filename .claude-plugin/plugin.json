@@ -1,19 +1,13 @@
 {
   "name": "rival-ads-io",
-  "displayName": "Rival Ads (rivalads.io)",
-  "version": "1.0.0",
+  "displayName": "Rival Ads IO",
+  "version": "1.0.1",
   "description": "Research your competitors' ads and marketing emails in Rival Ads: what they launch and stop on Meta, Google, TikTok, LinkedIn, Microsoft and Pinterest, the hooks and offers they repeat, and where they send traffic.",
   "author": {
     "name": "Edington Ltd",
     "url": "https://www.rivalads.io"
   },
   "homepage": "https://www.rivalads.io",
-  "privacyPolicyUrl": "https://www.rivalads.io/privacy",
   "license": "LicenseRef-Proprietary",
-  "keywords": [
-    "advertising",
-    "competitor research",
-    "ad library",
-    "marketing"
-  ]
+  "keywords": ["advertising", "competitor research", "ad library", "marketing"]
 }
